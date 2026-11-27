@@ -1,0 +1,6 @@
+﻿system,type,json_valid_%,mean_latency_s,violations_checked,compliance_checked_%,mixed_words,latin_words,length_ratio,same_as_reference
+zero,LLM,100.0,4.34,10,47.4,0,0,1.0,1
+controlled,LLM,100.0,3.38,0,100.0,0,0,1.02,1
+fewshot,LLM,100.0,2.89,0,100.0,0,0,1.0,1
+MarianMT,NMT,,,12,36.8,0,0,1.04,1
+NLLB,NMT,,,9,52.6,0,0,0.99,1
